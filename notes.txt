@@ -45,10 +45,12 @@ git add .
 # 4. Commit files
 git commit -m "Initial commit"
 
-# 5. Connect to your GitHub repo
+# 5. git branch -M main
+
+# 6. Connect to your GitHub repo
 git remote add origin https://github.com/MichaelD1976/xxxxxxxxxx.git
 
-# 6. Push to GitHub for the first time
+# 7. Push to GitHub for the first time
 git push -u origin main
 
 
